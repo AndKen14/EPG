@@ -1,22 +1,30 @@
 <?xml version="1.0" encoding="UTF-8" ?><tv date="20250903">
-<channel id="B1GLivePPV03.uk"><display-name>B1G Live PPV 03</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLivePPV04.uk"><display-name>B1G Live PPV 04</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveEvents07.uk"><display-name>B1G Live Events 07</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveEvents08.uk"><display-name>B1G Live Events 08</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveEvents09.uk"><display-name>B1G Live Events 09</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveEvents10.uk"><display-name>B1G Live Events 10</display-name><url>https://sky.com</url></channel>
-<channel id="B1GEPLEvent19.uk"><display-name>B1G | EPL Event 19</display-name><url>https://sky.com</url></channel>
-<channel id="B1GEPLEvent20.uk"><display-name>B1G | EPL Event 20</display-name><url>https://sky.com</url></channel>
-<channel id="B1GEPLEvent21.uk"><display-name>B1G | EPL Event 21</display-name><url>https://sky.com</url></channel>
-<channel id="B1GEPLEvent22.uk"><display-name>B1G | EPL Event 22</display-name><url>https://sky.com</url></channel>
-<channel id="B1GEPLEvent23.uk"><display-name>B1G | EPL Event 23</display-name><url>https://sky.com</url></channel>
-<channel id="B1GEPLEvent24.uk"><display-name>B1G | EPL Event 24</display-name><url>https://sky.com</url></channel>
-<channel id="B1GEPLEvent25.uk"><display-name>B1G | EPL Event 25</display-name><url>https://sky.com</url></channel>
-<channel id="B1GEPLEvent26.uk"><display-name>B1G | EPL Event 26</display-name><url>https://sky.com</url></channel>
-<channel id="B1GEPLEvent27.uk"><display-name>B1G | EPL Event 27</display-name><url>https://sky.com</url></channel>
-<channel id="B1GEPLEvent28.uk"><display-name>B1G | EPL Event 28</display-name><url>https://sky.com</url></channel>
-<channel id="B1GEPLEvent29.uk"><display-name>B1G | EPL Event 29</display-name><url>https://sky.com</url></channel>
-<channel id="B1GEPLEvent30.uk"><display-name>B1G | EPL Event 30</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports01.uk"><display-name>B1G Live Sports 01</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports02.uk"><display-name>B1G Live Sports 02</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports03.uk"><display-name>B1G Live Sports 03</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports04.uk"><display-name>B1G Live Sports 04</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports05.uk"><display-name>B1G Live Sports 05</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports06.uk"><display-name>B1G Live Sports 06</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports07.uk"><display-name>B1G Live Sports 07</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports08.uk"><display-name>B1G Live Sports 08</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports09.uk"><display-name>B1G Live Sports 09</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports10.uk"><display-name>B1G Live Sports 10</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports11.uk"><display-name>B1G Live Sports 11</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports12.uk"><display-name>B1G Live Sports 12</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveSports13.uk"><display-name>B1G Live Sports 13</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveFootball07.uk"><display-name>B1G | Live Football 07</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveFootball08.uk"><display-name>B1G | Live Football 08</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveFootball09.uk"><display-name>B1G | Live Football 09</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveFootball10.uk"><display-name>B1G | Live Football 10</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveFootball13.uk"><display-name>B1G | Live Football 13</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveFootball14.uk"><display-name>B1G | Live Football 14</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveFootball15.uk"><display-name>B1G | Live Football 15</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveFootball16.uk"><display-name>B1G | Live Football 16</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveFootball20.uk"><display-name>B1G | Live Football 20</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveFootball21.uk"><display-name>B1G | Live Football 21</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveFootball22.uk"><display-name>B1G | Live Football 22</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveFootball23.uk"><display-name>B1G | Live Football 23</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveEvents01.uk"><display-name>B1G Live Events 01</display-name><url>https://sky.com</url></channel>
 <channel id="B1GEPLEvent31.uk"><display-name>B1G | EPL Event 31</display-name><url>https://sky.com</url></channel>
 <channel id="B1GEPLEvent32.uk"><display-name>B1G | EPL Event 32</display-name><url>https://sky.com</url></channel>
 <channel id="B1GEPLEvent33.uk"><display-name>B1G | EPL Event 33</display-name><url>https://sky.com</url></channel>
@@ -29,47 +37,42 @@
 <channel id="B1GEPLEvent40.uk"><display-name>B1G | EPL Event 40</display-name><url>https://sky.com</url></channel>
 <channel id="B1GEPLEvent41.uk"><display-name>B1G | EPL Event 41</display-name><url>https://sky.com</url></channel>
 <channel id="B1GEPLEvent42.uk"><display-name>B1G | EPL Event 42</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL05.uk"><display-name>B1G NHL 05</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL06.uk"><display-name>B1G NHL 06</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL07.uk"><display-name>B1G NHL 07</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL08.uk"><display-name>B1G NHL 08</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL09.uk"><display-name>B1G NHL 09</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL10.uk"><display-name>B1G NHL 10</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL11.uk"><display-name>B1G NHL 11</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL12.uk"><display-name>B1G NHL 12</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL13.uk"><display-name>B1G NHL 13</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLigue07.uk"><display-name>B1G Ligue 1 07</display-name><url>https://sky.com</url></channel>
+<channel id="B1GUSTennis04.uk"><display-name>B1G US Tennis 04</display-name><url>https://sky.com</url></channel>
+<channel id="B1GUSTennis05.uk"><display-name>B1G US Tennis 05</display-name><url>https://sky.com</url></channel>
+<channel id="B1GUSTennis06.uk"><display-name>B1G US Tennis 06</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL01.uk"><display-name>B1G NHL 01</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL02.uk"><display-name>B1G NHL 02</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL03.uk"><display-name>B1G NHL 03</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL04.uk"><display-name>B1G NHL 04</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLigue08.uk"><display-name>B1G Ligue 1 08</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLigue09.uk"><display-name>B1G Ligue 1 09</display-name><url>https://sky.com</url></channel>
-<channel id="B1GWSL04.uk"><display-name>B1G WSL 04</display-name><url>https://sky.com</url></channel>
-<channel id="B1GWSL05.uk"><display-name>B1G WSL 05</display-name><url>https://sky.com</url></channel>
-<channel id="B1GWSL06.uk"><display-name>B1G WSL 06</display-name><url>https://sky.com</url></channel>
-<channel id="B1GWSL07.uk"><display-name>B1G WSL 07</display-name><url>https://sky.com</url></channel>
-<channel id="B1GMonoMax05.uk"><display-name>B1G | MonoMax PL 05</display-name><url>https://sky.com</url></channel>
-<channel id="B1GMonoMax06.uk"><display-name>B1G | MonoMax PL 06</display-name><url>https://sky.com</url></channel>
-<channel id="B1GMonoMax07.uk"><display-name>B1G | MonoMax PL 07</display-name><url>https://sky.com</url></channel>
 <channel id="B1GMonoMax08.uk"><display-name>B1G | MonoMax PL 08</display-name><url>https://sky.com</url></channel>
 <channel id="B1GMonoMax09.uk"><display-name>B1G | MonoMax PL 09</display-name><url>https://sky.com</url></channel>
 <channel id="B1GMonoMax10.uk"><display-name>B1G | MonoMax PL 10</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveRugby05.uk"><display-name>B1G Live Rugby 05</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveRugby06.uk"><display-name>B1G Live Rugby 06</display-name><url>https://sky.com</url></channel>
+<channel id="B1GUFC00.uk"><display-name>B1G UFC 00</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveDarts02.uk"><display-name>B1G Live Darts 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNFL11.uk"><display-name>B1G NFL 11</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNFL12.uk"><display-name>B1G NFL 12</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNFL13.uk"><display-name>B1G NFL 13</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNFL14.uk"><display-name>B1G NFL 14</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNBA01.uk"><display-name>B1G NBA 01</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNBA02.uk"><display-name>B1G NBA 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNBA03.uk"><display-name>B1G NBA 03</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNBA04.uk"><display-name>B1G NBA 04</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNBA05.uk"><display-name>B1G NBA 05</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNBA06.uk"><display-name>B1G NBA 06</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNBA07.uk"><display-name>B1G NBA 07</display-name><url>https://sky.com</url></channel>
 <channel id="B1GDirtVision01.uk"><display-name>B1G DirtVision 01</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLivePPV01.uk"><display-name>B1G Live PPV 01</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLivePPV02.uk"><display-name>B1G Live PPV 02</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLivePPV03.uk"><display-name>B1G Live PPV 03</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLivePPV04.uk"><display-name>B1G Live PPV 04</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveBoxing01.uk"><display-name>B1G Live Boxing 01</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveBoxing02.uk"><display-name>B1G Live Boxing 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveBoxing03.uk"><display-name>B1G Live Boxing 03</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveBoxing04.uk"><display-name>B1G Live Boxing 04</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveBoxing05.uk"><display-name>B1G Live Boxing 05</display-name><url>https://sky.com</url></channel>
-<channel id="B1GUFC00.uk"><display-name>B1G UFC 00</display-name><url>https://sky.com</url></channel>
 <channel id="B1GUFC01.uk"><display-name>B1G UFC 01</display-name><url>https://sky.com</url></channel>
 <channel id="B1GUFC02.uk"><display-name>B1G UFC 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GUFC03.uk"><display-name>B1G UFC 03</display-name><url>https://sky.com</url></channel>
@@ -82,12 +85,15 @@
 <channel id="B1GUFC10.uk"><display-name>B1G UFC 10</display-name><url>https://sky.com</url></channel>
 <channel id="B1G DAZNPPVFHD.uk"><display-name>B1G DAZN PPV FHD</display-name><url>https://sky.com</url></channel>
 <channel id="B1G DAZNPPVHD.uk"><display-name>B1G DAZN PPV HD</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveEvents01.uk"><display-name>B1G Live Events 01</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveEvents02.uk"><display-name>B1G Live Events 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveEvents03.uk"><display-name>B1G Live Events 03</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveEvents04.uk"><display-name>B1G Live Events 04</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveEvents05.uk"><display-name>B1G Live Events 05</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveEvents06.uk"><display-name>B1G Live Events 06</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveEvents07.uk"><display-name>B1G Live Events 07</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveEvents08.uk"><display-name>B1G Live Events 08</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveEvents09.uk"><display-name>B1G Live Events 09</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLiveEvents10.uk"><display-name>B1G Live Events 10</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveEvents11.uk"><display-name>B1G Live Events 11</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveEvents12.uk"><display-name>B1G Live Events 12</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveEvents13.uk"><display-name>B1G Live Events 13</display-name><url>https://sky.com</url></channel>
@@ -127,19 +133,6 @@
 <channel id="B1GFiteTV10.uk"><display-name>B1G Fite TV 10</display-name><url>https://sky.com</url></channel>
 <channel id="B1GFiteTV11.uk"><display-name>B1G Fite TV 11</display-name><url>https://sky.com</url></channel>
 <channel id="B1GFiteTV12.uk"><display-name>B1G Fite TV 12</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports01.uk"><display-name>B1G Live Sports 01</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports02.uk"><display-name>B1G Live Sports 02</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports03.uk"><display-name>B1G Live Sports 03</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports04.uk"><display-name>B1G Live Sports 04</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports05.uk"><display-name>B1G Live Sports 05</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports06.uk"><display-name>B1G Live Sports 06</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports07.uk"><display-name>B1G Live Sports 07</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports08.uk"><display-name>B1G Live Sports 08</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports09.uk"><display-name>B1G Live Sports 09</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports10.uk"><display-name>B1G Live Sports 10</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports11.uk"><display-name>B1G Live Sports 11</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports12.uk"><display-name>B1G Live Sports 12</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveSports13.uk"><display-name>B1G Live Sports 13</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveSports14.uk"><display-name>B1G Live Sports 14</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveSports15.uk"><display-name>B1G Live Sports 15</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveSports16.uk"><display-name>B1G Live Sports 16</display-name><url>https://sky.com</url></channel>
@@ -180,29 +173,29 @@
 <channel id="B1GEPLEvent16.uk"><display-name>B1G | EPL Event 16</display-name><url>https://sky.com</url></channel>
 <channel id="B1GEPLEvent17.uk"><display-name>B1G | EPL Event 17</display-name><url>https://sky.com</url></channel>
 <channel id="B1GEPLEvent18.uk"><display-name>B1G | EPL Event 18</display-name><url>https://sky.com</url></channel>
+<channel id="B1GEPLEvent19.uk"><display-name>B1G | EPL Event 19</display-name><url>https://sky.com</url></channel>
+<channel id="B1GEPLEvent20.uk"><display-name>B1G | EPL Event 20</display-name><url>https://sky.com</url></channel>
+<channel id="B1GEPLEvent21.uk"><display-name>B1G | EPL Event 21</display-name><url>https://sky.com</url></channel>
+<channel id="B1GEPLEvent22.uk"><display-name>B1G | EPL Event 22</display-name><url>https://sky.com</url></channel>
+<channel id="B1GEPLEvent23.uk"><display-name>B1G | EPL Event 23</display-name><url>https://sky.com</url></channel>
+<channel id="B1GEPLEvent24.uk"><display-name>B1G | EPL Event 24</display-name><url>https://sky.com</url></channel>
+<channel id="B1GEPLEvent25.uk"><display-name>B1G | EPL Event 25</display-name><url>https://sky.com</url></channel>
+<channel id="B1GEPLEvent26.uk"><display-name>B1G | EPL Event 26</display-name><url>https://sky.com</url></channel>
+<channel id="B1GEPLEvent27.uk"><display-name>B1G | EPL Event 27</display-name><url>https://sky.com</url></channel>
+<channel id="B1GEPLEvent28.uk"><display-name>B1G | EPL Event 28</display-name><url>https://sky.com</url></channel>
+<channel id="B1GEPLEvent29.uk"><display-name>B1G | EPL Event 29</display-name><url>https://sky.com</url></channel>
+<channel id="B1GEPLEvent30.uk"><display-name>B1G | EPL Event 30</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball01.uk"><display-name>B1G | Live Football 01</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball02.uk"><display-name>B1G | Live Football 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball03.uk"><display-name>B1G | Live Football 03</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball04.uk"><display-name>B1G | Live Football 04</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball05.uk"><display-name>B1G | Live Football 05</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball06.uk"><display-name>B1G | Live Football 06</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveFootball07.uk"><display-name>B1G | Live Football 07</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveFootball08.uk"><display-name>B1G | Live Football 08</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveFootball09.uk"><display-name>B1G | Live Football 09</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveFootball10.uk"><display-name>B1G | Live Football 10</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball11.uk"><display-name>B1G | Live Football 11</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball12.uk"><display-name>B1G | Live Football 12</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveFootball13.uk"><display-name>B1G | Live Football 13</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveFootball14.uk"><display-name>B1G | Live Football 14</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveFootball15.uk"><display-name>B1G | Live Football 15</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveFootball16.uk"><display-name>B1G | Live Football 16</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball17.uk"><display-name>B1G | Live Football 17</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball18.uk"><display-name>B1G | Live Football 18</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball19.uk"><display-name>B1G | Live Football 19</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveFootball20.uk"><display-name>B1G | Live Football 20</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveFootball21.uk"><display-name>B1G | Live Football 21</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveFootball22.uk"><display-name>B1G | Live Football 22</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveFootball23.uk"><display-name>B1G | Live Football 23</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball24.uk"><display-name>B1G | Live Football 24</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball25.uk"><display-name>B1G | Live Football 25</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveFootball26.uk"><display-name>B1G | Live Football 26</display-name><url>https://sky.com</url></channel>
@@ -342,15 +335,23 @@
 <channel id="B1GMonoMax02.uk"><display-name>B1G | MonoMax PL 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GMonoMax03.uk"><display-name>B1G | MonoMax PL 03</display-name><url>https://sky.com</url></channel>
 <channel id="B1GMonoMax04.uk"><display-name>B1G | MonoMax PL 04</display-name><url>https://sky.com</url></channel>
+<channel id="B1GMonoMax05.uk"><display-name>B1G | MonoMax PL 05</display-name><url>https://sky.com</url></channel>
+<channel id="B1GMonoMax06.uk"><display-name>B1G | MonoMax PL 06</display-name><url>https://sky.com</url></channel>
+<channel id="B1GMonoMax07.uk"><display-name>B1G | MonoMax PL 07</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLigue01.uk"><display-name>B1G Ligue 1 01</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLigue02.uk"><display-name>B1G Ligue 1 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLigue03.uk"><display-name>B1G Ligue 1 03</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLigue04.uk"><display-name>B1G Ligue 1 04</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLigue05.uk"><display-name>B1G Ligue 1 05</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLigue06.uk"><display-name>B1G Ligue 1 06</display-name><url>https://sky.com</url></channel>
+<channel id="B1GLigue07.uk"><display-name>B1G Ligue 1 07</display-name><url>https://sky.com</url></channel>
 <channel id="B1GWSL01.uk"><display-name>B1G WSL 01</display-name><url>https://sky.com</url></channel>
 <channel id="B1GWSL02.uk"><display-name>B1G WSL 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GWSL03.uk"><display-name>B1G WSL 03</display-name><url>https://sky.com</url></channel>
+<channel id="B1GWSL04.uk"><display-name>B1G WSL 04</display-name><url>https://sky.com</url></channel>
+<channel id="B1GWSL05.uk"><display-name>B1G WSL 05</display-name><url>https://sky.com</url></channel>
+<channel id="B1GWSL06.uk"><display-name>B1G WSL 06</display-name><url>https://sky.com</url></channel>
+<channel id="B1GWSL07.uk"><display-name>B1G WSL 07</display-name><url>https://sky.com</url></channel>
 <channel id="B1GAFL01.uk"><display-name>B1G AFL 01</display-name><url>https://sky.com</url></channel>
 <channel id="B1GAFL02.uk"><display-name>B1G AFL 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GAFL03.uk"><display-name>B1G AFL 03</display-name><url>https://sky.com</url></channel>
@@ -372,8 +373,6 @@
 <channel id="B1GLiveRugby02.uk"><display-name>B1G Live Rugby 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveRugby03.uk"><display-name>B1G Live Rugby 03</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveRugby04.uk"><display-name>B1G Live Rugby 04</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveRugby05.uk"><display-name>B1G Live Rugby 05</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveRugby06.uk"><display-name>B1G Live Rugby 06</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveRugby07.uk"><display-name>B1G Live Rugby 07</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveRugby08.uk"><display-name>B1G Live Rugby 08</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveRugby09.uk"><display-name>B1G Live Rugby 09</display-name><url>https://sky.com</url></channel>
@@ -403,7 +402,6 @@
 <channel id="B1GFloRugby07.uk"><display-name>B1G Flo Rugby 07</display-name><url>https://sky.com</url></channel>
 <channel id="B1GFloRugby08.uk"><display-name>B1G Flo Rugby 08</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveDarts01.uk"><display-name>B1G Live Darts 01</display-name><url>https://sky.com</url></channel>
-<channel id="B1GLiveDarts02.uk"><display-name>B1G Live Darts 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveDarts03.uk"><display-name>B1G Live Darts 03</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveDarts04.uk"><display-name>B1G Live Darts 04</display-name><url>https://sky.com</url></channel>
 <channel id="B1GLiveDarts05.uk"><display-name>B1G Live Darts 05</display-name><url>https://sky.com</url></channel>
@@ -448,7 +446,7 @@
 <channel id="B1GMLB15.uk"><display-name>B1G MLB 15</display-name><url>https://sky.com</url></channel>
 <channel id="B1GMLB16.uk"><display-name>B1G MLB 16</display-name><url>https://sky.com</url></channel>
 <channel id="B1GMLB17.uk"><display-name>B1G MLB 17</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNBA01.uk"><display-name>B1G NBA 01</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNBA07.uk"><display-name>B1G NBA 07</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNBA08.uk"><display-name>B1G NBA 08</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNBA09.uk"><display-name>B1G NBA 09</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNBA10.uk"><display-name>B1G NBA 10</display-name><url>https://sky.com</url></channel>
@@ -500,10 +498,15 @@
 <channel id="B1GNFL10.uk"><display-name>B1G NFL 10</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNFL15.uk"><display-name>B1G NFL 15</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNFL16.uk"><display-name>B1G NFL 16</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL01.uk"><display-name>B1G NHL 01</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL02.uk"><display-name>B1G NHL 02</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL03.uk"><display-name>B1G NHL 03</display-name><url>https://sky.com</url></channel>
-<channel id="B1GNHL04.uk"><display-name>B1G NHL 04</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL05.uk"><display-name>B1G NHL 05</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL06.uk"><display-name>B1G NHL 06</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL07.uk"><display-name>B1G NHL 07</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL08.uk"><display-name>B1G NHL 08</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL09.uk"><display-name>B1G NHL 09</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL10.uk"><display-name>B1G NHL 10</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL11.uk"><display-name>B1G NHL 11</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL12.uk"><display-name>B1G NHL 12</display-name><url>https://sky.com</url></channel>
+<channel id="B1GNHL13.uk"><display-name>B1G NHL 13</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNHL14.uk"><display-name>B1G NHL 14</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNHL15.uk"><display-name>B1G NHL 15</display-name><url>https://sky.com</url></channel>
 <channel id="B1GNHL16.uk"><display-name>B1G NHL 16</display-name><url>https://sky.com</url></channel>
@@ -719,9 +722,6 @@
 <channel id="B1GUSTennis01.uk"><display-name>B1G US Tennis 01</display-name><url>https://sky.com</url></channel>
 <channel id="B1GUSTennis02.uk"><display-name>B1G US Tennis 02</display-name><url>https://sky.com</url></channel>
 <channel id="B1GUSTennis03.uk"><display-name>B1G US Tennis 03</display-name><url>https://sky.com</url></channel>
-<channel id="B1GUSTennis04.uk"><display-name>B1G US Tennis 04</display-name><url>https://sky.com</url></channel>
-<channel id="B1GUSTennis05.uk"><display-name>B1G US Tennis 05</display-name><url>https://sky.com</url></channel>
-<channel id="B1GUSTennis06.uk"><display-name>B1G US Tennis 06</display-name><url>https://sky.com</url></channel>
 <channel id="B1GUSTennis07.uk"><display-name>B1G US Tennis 07</display-name><url>https://sky.com</url></channel>
 <channel id="B1GUSTennis08.uk"><display-name>B1G US Tennis 08</display-name><url>https://sky.com</url></channel>
 <channel id="B1GUSTennis09.uk"><display-name>B1G US Tennis 09</display-name><url>https://sky.com</url></channel>
@@ -1024,60 +1024,84 @@
 <channel id="B1GUEFA33.uk"><display-name>UEFA 33</display-name><url>https://sky.com</url></channel>
 <channel id="B1GUEFA34.uk"><display-name>UEFA 34</display-name><url>https://sky.com</url></channel>
 <channel id="B1GUEFA35.uk"><display-name>UEFA 35</display-name><url>https://sky.com</url></channel>
-<programme start="20261213000000 +0000" stop="20261213000000 +0000" channel="B1GLivePPV03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213040000 +0000" channel="B1GLivePPV03.uk"><title lang="en">BOXING: Erislandy Lar</title><desc lang="en">BOXING: Erislandy Lara vs. Tim Tszyu FHD (Sun 00:00 UK)</desc></programme>
-<programme start="20261213040000 +0000" stop="20261218235959 +0000" channel="B1GLivePPV03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213000000 +0000" channel="B1GLivePPV04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213040000 +0000" channel="B1GLivePPV04.uk"><title lang="en">BOXING: Erislandy Lar</title><desc lang="en">BOXING: Erislandy Lara vs. Tim Tszyu HD (Sun 00:00 UK)</desc></programme>
-<programme start="20261213040000 +0000" stop="20261218235959 +0000" channel="B1GLivePPV04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213000000 +0000" channel="B1GLiveEvents07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213040000 +0000" channel="B1GLiveEvents07.uk"><title lang="en">LIVE EVENT 07 - 7pm G</title><desc lang="en">LIVE EVENT 07 - 7pm GCW Deck the Halls with Light Tubes</desc></programme>
-<programme start="20261213040000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213000000 +0000" channel="B1GLiveEvents08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213040000 +0000" channel="B1GLiveEvents08.uk"><title lang="en">LIVE EVENT 08 - 7pm P</title><desc lang="en">LIVE EVENT 08 - 7pm Prelims Lara v Tszyu</desc></programme>
-<programme start="20261213040000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="B1GLiveEvents09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213020000 +0000" stop="20261213060000 +0000" channel="B1GLiveEvents09.uk"><title lang="en">LIVE EVENT 09 - 9pm L</title><desc lang="en">LIVE EVENT 09 - 9pm Lara v Tszyu</desc></programme>
-<programme start="20261213060000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213010000 +0000" channel="B1GLiveEvents10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213010000 +0000" stop="20261213050000 +0000" channel="B1GLiveEvents10.uk"><title lang="en">LIVE EVENT 10 - 8pm C</title><desc lang="en">LIVE EVENT 10 - 8pm Championship Enduro Series</desc></programme>
-<programme start="20261213050000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GEPLEvent19.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GEPLEvent19.uk"><title lang="en">19. EPL 05 | Arsenal </title><desc lang="en">19. EPL 05 | Arsenal vs Bournemouth (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent19.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GEPLEvent20.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GEPLEvent20.uk"><title lang="en">20. EPL 05 | Arsenal </title><desc lang="en">20. EPL 05 | Arsenal vs Bournemouth (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent20.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GEPLEvent21.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GEPLEvent21.uk"><title lang="en">21. EPL 05 | Arsenal </title><desc lang="en">21. EPL 05 | Arsenal vs Bournemouth (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent21.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GEPLEvent22.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GEPLEvent22.uk"><title lang="en">22. EPL 05 | Arsenal </title><desc lang="en">22. EPL 05 | Arsenal vs Bournemouth (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent22.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GEPLEvent23.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GEPLEvent23.uk"><title lang="en">23. EPL 06 | Brighton</title><desc lang="en">23. EPL 06 | Brighton vs Everton (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent23.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GEPLEvent24.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GEPLEvent24.uk"><title lang="en">24. EPL 06 | Brighton</title><desc lang="en">24. EPL 06 | Brighton vs Everton (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent24.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GEPLEvent25.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GEPLEvent25.uk"><title lang="en">25. EPL 06 | Brighton</title><desc lang="en">25. EPL 06 | Brighton vs Everton (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent25.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GEPLEvent26.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GEPLEvent26.uk"><title lang="en">26. EPL 06 | Brighton</title><desc lang="en">26. EPL 06 | Brighton vs Everton (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent26.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GEPLEvent27.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GEPLEvent27.uk"><title lang="en">27. EPL 07 | Sunderla</title><desc lang="en">27. EPL 07 | Sunderland vs Nottingham Forest (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent27.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GEPLEvent28.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GEPLEvent28.uk"><title lang="en">28. EPL 07 | Sunderla</title><desc lang="en">28. EPL 07 | Sunderland vs Nottingham Forest (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent28.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GEPLEvent29.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GEPLEvent29.uk"><title lang="en">29. EPL 07 | Sunderla</title><desc lang="en">29. EPL 07 | Sunderland vs Nottingham Forest (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent29.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GEPLEvent30.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GEPLEvent30.uk"><title lang="en">30. EPL 07 | Sunderla</title><desc lang="en">30. EPL 07 | Sunderland vs Nottingham Forest (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent30.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213160000 +0000" channel="B1GLiveSports01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213160000 +0000" stop="20261213210000 +0000" channel="B1GLiveSports01.uk"><title lang="en">01. ATP | Next Gen Fi</title><desc lang="en">01. ATP | Next Gen Finals (Sun 16:00 UK)</desc></programme>
+<programme start="20261213210000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213160000 +0000" channel="B1GLiveSports02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213160000 +0000" stop="20261213210000 +0000" channel="B1GLiveSports02.uk"><title lang="en">02. ATP | Next Gen Fi</title><desc lang="en">02. ATP | Next Gen Finals (Sun 16:00 UK)</desc></programme>
+<programme start="20261213210000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213160000 +0000" channel="B1GLiveSports03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213160000 +0000" stop="20261213210000 +0000" channel="B1GLiveSports03.uk"><title lang="en">03. ATP | Next Gen Fi</title><desc lang="en">03. ATP | Next Gen Finals (Sun 16:00 UK)</desc></programme>
+<programme start="20261213210000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213190000 +0000" channel="B1GLiveSports04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213190000 +0000" stop="20261214000000 +0000" channel="B1GLiveSports04.uk"><title lang="en">04. Darts | World Dar</title><desc lang="en">04. Darts | World Darts Championship (Sun 12:30/19:00 UK)</desc></programme>
+<programme start="20261214000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213190000 +0000" channel="B1GLiveSports05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213190000 +0000" stop="20261214000000 +0000" channel="B1GLiveSports05.uk"><title lang="en">05. Darts | World Dar</title><desc lang="en">05. Darts | World Darts Championship (Sun 12:30/19:00 UK)</desc></programme>
+<programme start="20261214000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213190000 +0000" channel="B1GLiveSports06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213190000 +0000" stop="20261214000000 +0000" channel="B1GLiveSports06.uk"><title lang="en">06. Darts | World Dar</title><desc lang="en">06. Darts | World Darts Championship (Sun 12:30/19:00 UK)</desc></programme>
+<programme start="20261214000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213190000 +0000" channel="B1GLiveSports07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213190000 +0000" stop="20261214000000 +0000" channel="B1GLiveSports07.uk"><title lang="en">07. Darts | World Dar</title><desc lang="en">07. Darts | World Darts Championship (Sun 12:30/19:00 UK)</desc></programme>
+<programme start="20261214000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213190000 +0000" channel="B1GLiveSports08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213190000 +0000" stop="20261214000000 +0000" channel="B1GLiveSports08.uk"><title lang="en">08. Darts | World Dar</title><desc lang="en">08. Darts | World Darts Championship (Sun 12:30/19:00 UK)</desc></programme>
+<programme start="20261214000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213180000 +0000" channel="B1GLiveSports09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213180000 +0000" stop="20261213230000 +0000" channel="B1GLiveSports09.uk"><title lang="en">09. PGA Tour | Grant </title><desc lang="en">09. PGA Tour | Grant Thornton Invitational (Sun 13:45/18:00 UK)</desc></programme>
+<programme start="20261213230000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213180000 +0000" channel="B1GLiveSports10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213180000 +0000" stop="20261213230000 +0000" channel="B1GLiveSports10.uk"><title lang="en">10. PGA Tour | Grant </title><desc lang="en">10. PGA Tour | Grant Thornton Invitational (Sun 13:45/18:00 UK)</desc></programme>
+<programme start="20261213230000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213180000 +0000" channel="B1GLiveSports11.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213180000 +0000" stop="20261213230000 +0000" channel="B1GLiveSports11.uk"><title lang="en">11. PGA Tour | Grant </title><desc lang="en">11. PGA Tour | Grant Thornton Invitational (Sun 13:45/18:00 UK)</desc></programme>
+<programme start="20261213230000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports11.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213180000 +0000" channel="B1GLiveSports12.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213180000 +0000" stop="20261213230000 +0000" channel="B1GLiveSports12.uk"><title lang="en">12. PGA Tour | Grant </title><desc lang="en">12. PGA Tour | Grant Thornton Invitational (Sun 13:45/18:00 UK)</desc></programme>
+<programme start="20261213230000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports12.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213163000 +0000" channel="B1GLiveSports13.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213163000 +0000" stop="20261213213000 +0000" channel="B1GLiveSports13.uk"><title lang="en">13. Camogie Final | C</title><desc lang="en">13. Camogie Final | Cuchullains Dun Lathai vs Sarsfields (Sun 16:30 UK)</desc></programme>
+<programme start="20261213213000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports13.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213170000 +0000" channel="B1GLiveFootball07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213170000 +0000" stop="20261213200000 +0000" channel="B1GLiveFootball07.uk"><title lang="en">07. Serie A | Parma v</title><desc lang="en">07. Serie A | Parma vs Fiorentina (Sun 17:00 UK)</desc></programme>
+<programme start="20261213200000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213170000 +0000" channel="B1GLiveFootball08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213170000 +0000" stop="20261213200000 +0000" channel="B1GLiveFootball08.uk"><title lang="en">08. Serie A | Parma v</title><desc lang="en">08. Serie A | Parma vs Fiorentina (Sun 17:00 UK)</desc></programme>
+<programme start="20261213200000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213194500 +0000" channel="B1GLiveFootball09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213194500 +0000" stop="20261213224500 +0000" channel="B1GLiveFootball09.uk"><title lang="en">09. Serie A | Napoli </title><desc lang="en">09. Serie A | Napoli vs AC Milan (Sun 19:45 UK)</desc></programme>
+<programme start="20261213224500 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213194500 +0000" channel="B1GLiveFootball10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213194500 +0000" stop="20261213224500 +0000" channel="B1GLiveFootball10.uk"><title lang="en">10. Serie A | Napoli </title><desc lang="en">10. Serie A | Napoli vs AC Milan (Sun 19:45 UK)</desc></programme>
+<programme start="20261213224500 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213163000 +0000" channel="B1GLiveFootball13.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213163000 +0000" stop="20261213193000 +0000" channel="B1GLiveFootball13.uk"><title lang="en">13. Bundesliga | Hoff</title><desc lang="en">13. Bundesliga | Hoffenheim vs Bayern Munich (Sat 16:30 UK)</desc></programme>
+<programme start="20261213193000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball13.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213163000 +0000" channel="B1GLiveFootball14.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213163000 +0000" stop="20261213193000 +0000" channel="B1GLiveFootball14.uk"><title lang="en">14. Bundesliga | Hoff</title><desc lang="en">14. Bundesliga | Hoffenheim vs Bayern Munich (Sat 16:30 UK)</desc></programme>
+<programme start="20261213193000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball14.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213183000 +0000" channel="B1GLiveFootball15.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213183000 +0000" stop="20261213213000 +0000" channel="B1GLiveFootball15.uk"><title lang="en">15. Bundesliga | Werd</title><desc lang="en">15. Bundesliga | Werder Bremen vs Leverkusen (Sat 18:30 UK)</desc></programme>
+<programme start="20261213213000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball15.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213183000 +0000" channel="B1GLiveFootball16.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213183000 +0000" stop="20261213213000 +0000" channel="B1GLiveFootball16.uk"><title lang="en">16. Bundesliga | Werd</title><desc lang="en">16. Bundesliga | Werder Bremen vs Leverkusen (Sat 18:30 UK)</desc></programme>
+<programme start="20261213213000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball16.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213190000 +0000" channel="B1GLiveFootball20.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213190000 +0000" stop="20261213220000 +0000" channel="B1GLiveFootball20.uk"><title lang="en">20. Eredivisie | Ajax</title><desc lang="en">20. Eredivisie | Ajax vs Cambuur (Sun 19:00 UK)</desc></programme>
+<programme start="20261213220000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball20.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213160000 +0000" channel="B1GLiveFootball21.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213160000 +0000" stop="20261213190000 +0000" channel="B1GLiveFootball21.uk"><title lang="en">21. Super Lig | Fener</title><desc lang="en">21. Super Lig | Fenerbahce vs Trabzonspor (Sun 16:00 UK)</desc></programme>
+<programme start="20261213190000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball21.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213160000 +0000" channel="B1GLiveFootball22.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213160000 +0000" stop="20261213190000 +0000" channel="B1GLiveFootball22.uk"><title lang="en">22. Super Lig | Fener</title><desc lang="en">22. Super Lig | Fenerbahce vs Trabzonspor (Sun 16:00 UK)</desc></programme>
+<programme start="20261213190000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball22.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213203000 +0000" channel="B1GLiveFootball23.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213203000 +0000" stop="20261213233000 +0000" channel="B1GLiveFootball23.uk"><title lang="en">23. Liga Portugal | P</title><desc lang="en">23. Liga Portugal | Porto vs Estrela Amadora (Sun 20:30 UK)</desc></programme>
+<programme start="20261213233000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball23.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261214010000 +0000" channel="B1GLiveEvents01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261214010000 +0000" stop="20261214050000 +0000" channel="B1GLiveEvents01.uk"><title lang="en">LIVE EVENT 01 - 8pm A</title><desc lang="en">LIVE EVENT 01 - 8pm Anthony Pettis FC 27</desc></programme>
+<programme start="20261214050000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261213163000 +0000" channel="B1GEPLEvent31.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213163000 +0000" stop="20261213193000 +0000" channel="B1GEPLEvent31.uk"><title lang="en">31. EPL 08 | Coventry</title><desc lang="en">31. EPL 08 | Coventry City vs Aston Villa (Sun 16:30 UK)</desc></programme>
 <programme start="20261213193000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent31.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
@@ -1114,63 +1138,33 @@
 <programme start="20261213000000 +0000" stop="20261214200000 +0000" channel="B1GEPLEvent42.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261214200000 +0000" stop="20261214230000 +0000" channel="B1GEPLEvent42.uk"><title lang="en">42. EPL 10 | Hull Cit</title><desc lang="en">42. EPL 10 | Hull City vs Tottenham (Mon 20:00 UK)</desc></programme>
 <programme start="20261214230000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent42.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213000000 +0000" channel="B1GNHL05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213033000 +0000" channel="B1GNHL05.uk"><title lang="en">NHL | 05 - 7pm Ducks </title><desc lang="en">NHL | 05 - 7pm Ducks @ Sabres</desc></programme>
-<programme start="20261213033000 +0000" stop="20261218235959 +0000" channel="B1GNHL05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213000000 +0000" channel="B1GNHL06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213033000 +0000" channel="B1GNHL06.uk"><title lang="en">NHL | 06 - 7pm Golden</title><desc lang="en">NHL | 06 - 7pm Golden Knights @ Maple Leafs</desc></programme>
-<programme start="20261213033000 +0000" stop="20261218235959 +0000" channel="B1GNHL06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213000000 +0000" channel="B1GNHL07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213033000 +0000" channel="B1GNHL07.uk"><title lang="en">NHL | 07 - 7pm Oilers</title><desc lang="en">NHL | 07 - 7pm Oilers @ Senators</desc></programme>
-<programme start="20261213033000 +0000" stop="20261218235959 +0000" channel="B1GNHL07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213000000 +0000" channel="B1GNHL08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213033000 +0000" channel="B1GNHL08.uk"><title lang="en">NHL | 08 - 7pm Panthe</title><desc lang="en">NHL | 08 - 7pm Panthers @ Red Wings</desc></programme>
-<programme start="20261213033000 +0000" stop="20261218235959 +0000" channel="B1GNHL08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213000000 +0000" channel="B1GNHL09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213033000 +0000" channel="B1GNHL09.uk"><title lang="en">NHL | 09 - 7pm Mammot</title><desc lang="en">NHL | 09 - 7pm Mammoth @ Blackhawks</desc></programme>
-<programme start="20261213033000 +0000" stop="20261218235959 +0000" channel="B1GNHL09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213010000 +0000" channel="B1GNHL10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213010000 +0000" stop="20261213043000 +0000" channel="B1GNHL10.uk"><title lang="en">NHL | 10 - 8pm Blues </title><desc lang="en">NHL | 10 - 8pm Blues @ Stars</desc></programme>
-<programme start="20261213043000 +0000" stop="20261218235959 +0000" channel="B1GNHL10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="B1GNHL11.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213020000 +0000" stop="20261213053000 +0000" channel="B1GNHL11.uk"><title lang="en">NHL | 11 - 9pm Capita</title><desc lang="en">NHL | 11 - 9pm Capitals @ Avalanche</desc></programme>
-<programme start="20261213053000 +0000" stop="20261218235959 +0000" channel="B1GNHL11.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="B1GNHL12.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213030000 +0000" stop="20261213063000 +0000" channel="B1GNHL12.uk"><title lang="en">NHL | 12 - 10pm Canuc</title><desc lang="en">NHL | 12 - 10pm Canucks @ Kings</desc></programme>
-<programme start="20261213063000 +0000" stop="20261218235959 +0000" channel="B1GNHL12.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="B1GNHL13.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213030000 +0000" stop="20261213063000 +0000" channel="B1GNHL13.uk"><title lang="en">NHL | 13 - 10pm Preda</title><desc lang="en">NHL | 13 - 10pm Predators @ Kraken</desc></programme>
-<programme start="20261213063000 +0000" stop="20261218235959 +0000" channel="B1GNHL13.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GLigue07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GLigue07.uk"><title lang="en">L1 Pass 07 | Lorient </title><desc lang="en">L1 Pass 07 | Lorient vs Lille (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GLigue07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213163000 +0000" channel="B1GUSTennis04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213163000 +0000" stop="20261214023000 +0000" channel="B1GUSTennis04.uk"><title lang="en">Tennis  04: Rublev, A</title><desc lang="en">Tennis  04: Rublev, Andrey vs Borg, Leo @ Dec 13 16:30 PM - Ultimate Tennis Showdown (UTS</desc></programme>
+<programme start="20261214023000 +0000" stop="20261218235959 +0000" channel="B1GUSTennis04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213170000 +0000" channel="B1GUSTennis05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213170000 +0000" stop="20261213200000 +0000" channel="B1GUSTennis05.uk"><title lang="en">Tennis  05: Landaluce</title><desc lang="en">Tennis  05: Landaluce, Martin vs Blanch, Darwin @ Dec 13 17:00 PM - Next Gen ATP Final</desc></programme>
+<programme start="20261213200000 +0000" stop="20261218235959 +0000" channel="B1GUSTennis05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213173000 +0000" channel="B1GUSTennis06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213173000 +0000" stop="20261213203000 +0000" channel="B1GUSTennis06.uk"><title lang="en">Tennis  06: TBD vs TB</title><desc lang="en">Tennis  06: TBD vs TBD @ Dec 13 17:30 PM - Ultimate Tennis Showdown (UTS</desc></programme>
+<programme start="20261213203000 +0000" stop="20261218235959 +0000" channel="B1GUSTennis06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213180000 +0000" channel="B1GNHL01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="B1GNHL01.uk"><title lang="en">NHL | 01 - 1pm Bruins</title><desc lang="en">NHL | 01 - 1pm Bruins @ Hurricanes</desc></programme>
+<programme start="20261213210000 +0000" stop="20261218235959 +0000" channel="B1GNHL01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213230000 +0000" channel="B1GNHL02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213230000 +0000" stop="20261214023000 +0000" channel="B1GNHL02.uk"><title lang="en">NHL | 02 - 6pm Blue J</title><desc lang="en">NHL | 02 - 6pm Blue Jackets @ Rangers</desc></programme>
+<programme start="20261214023000 +0000" stop="20261218235959 +0000" channel="B1GNHL02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261214000000 +0000" channel="B1GNHL03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261214000000 +0000" stop="20261214033000 +0000" channel="B1GNHL03.uk"><title lang="en">NHL | 03 - 7pm Ducks </title><desc lang="en">NHL | 03 - 7pm Ducks @ Maple Leafs</desc></programme>
+<programme start="20261214033000 +0000" stop="20261218235959 +0000" channel="B1GNHL03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261214010000 +0000" channel="B1GNHL04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261214010000 +0000" stop="20261214043000 +0000" channel="B1GNHL04.uk"><title lang="en">NHL | 04 - 8pm Lightn</title><desc lang="en">NHL | 04 - 8pm Lightning @ Blues</desc></programme>
+<programme start="20261214043000 +0000" stop="20261218235959 +0000" channel="B1GNHL04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261213161500 +0000" channel="B1GLigue08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213161500 +0000" stop="20261213191500 +0000" channel="B1GLigue08.uk"><title lang="en">L1 Pass 08 | Rennes v</title><desc lang="en">L1 Pass 08 | Rennes vs Monaco (Sun 16:15 UK)</desc></programme>
 <programme start="20261213191500 +0000" stop="20261218235959 +0000" channel="B1GLigue08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261213194500 +0000" channel="B1GLigue09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213194500 +0000" stop="20261213224500 +0000" channel="B1GLigue09.uk"><title lang="en">L1 Pass 09 | Lyon vs </title><desc lang="en">L1 Pass 09 | Lyon vs Marseille (Sun 19:45 UK)</desc></programme>
 <programme start="20261213224500 +0000" stop="20261218235959 +0000" channel="B1GLigue09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213120000 +0000" channel="B1GWSL04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213120000 +0000" stop="20261213150000 +0000" channel="B1GWSL04.uk"><title lang="en">WSL 04 | Manchester U</title><desc lang="en">WSL 04 | Manchester United vs Brighton (Sun 12:00 UK)</desc></programme>
-<programme start="20261213150000 +0000" stop="20261218235959 +0000" channel="B1GWSL04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213120000 +0000" channel="B1GWSL05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213120000 +0000" stop="20261213150000 +0000" channel="B1GWSL05.uk"><title lang="en">WSL 05 | Crystal Pala</title><desc lang="en">WSL 05 | Crystal Palace vs Manchester City (Sun 12:00 UK)</desc></programme>
-<programme start="20261213150000 +0000" stop="20261218235959 +0000" channel="B1GWSL05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GWSL06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GWSL06.uk"><title lang="en">WSL 06 | Birmingham C</title><desc lang="en">WSL 06 | Birmingham City vs Liverpool (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GWSL06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GWSL07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GWSL07.uk"><title lang="en">WSL 07 | West Ham vs </title><desc lang="en">WSL 07 | West Ham vs Aston Villa (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GWSL07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GMonoMax05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GMonoMax05.uk"><title lang="en">TH | MonoMax PL 05: A</title><desc lang="en">TH | MonoMax PL 05: Arsenal vs Bournemouth (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GMonoMax05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GMonoMax06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GMonoMax06.uk"><title lang="en">TH | MonoMax PL 06: B</title><desc lang="en">TH | MonoMax PL 06: Brighton vs Everton (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GMonoMax06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213140000 +0000" channel="B1GMonoMax07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213140000 +0000" stop="20261213170000 +0000" channel="B1GMonoMax07.uk"><title lang="en">TH | MonoMax PL 07: S</title><desc lang="en">TH | MonoMax PL 07: Sunderland vs Nottingham Forest (Sun 14:00 UK)</desc></programme>
-<programme start="20261213170000 +0000" stop="20261218235959 +0000" channel="B1GMonoMax07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261213163000 +0000" channel="B1GMonoMax08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213163000 +0000" stop="20261213193000 +0000" channel="B1GMonoMax08.uk"><title lang="en">TH | MonoMax PL 08: C</title><desc lang="en">TH | MonoMax PL 08: Coventry City vs Aston Villa (Sun 16:30 UK)</desc></programme>
 <programme start="20261213193000 +0000" stop="20261218235959 +0000" channel="B1GMonoMax08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
@@ -1180,6 +1174,18 @@
 <programme start="20261213000000 +0000" stop="20261214200000 +0000" channel="B1GMonoMax10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261214200000 +0000" stop="20261214230000 +0000" channel="B1GMonoMax10.uk"><title lang="en">TH | MonoMax PL 10: H</title><desc lang="en">TH | MonoMax PL 10: Hull City vs Tottenham (Mon 20:00 UK)</desc></programme>
 <programme start="20261214230000 +0000" stop="20261218235959 +0000" channel="B1GMonoMax10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213173000 +0000" channel="B1GLiveRugby05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213173000 +0000" stop="20261213203000 +0000" channel="B1GLiveRugby05.uk"><title lang="en">05. Investec Champion</title><desc lang="en">05. Investec Champions Cup | Racing 92 vs Gloucester (Sun 17:30 UK)</desc></programme>
+<programme start="20261213203000 +0000" stop="20261218235959 +0000" channel="B1GLiveRugby05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213173000 +0000" channel="B1GLiveRugby06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213173000 +0000" stop="20261213203000 +0000" channel="B1GLiveRugby06.uk"><title lang="en">06. Investec Champion</title><desc lang="en">06. Investec Champions Cup | Racing 92 vs Gloucester (Sun 17:30 UK)</desc></programme>
+<programme start="20261213203000 +0000" stop="20261218235959 +0000" channel="B1GLiveRugby06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261214015500 +0000" channel="B1GUFC00.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261214015500 +0000" stop="20261214070000 +0000" channel="B1GUFC00.uk"><title lang="en">UFC event 00 : ANTHON</title><desc lang="en">UFC event 00 : ANTHONY PETTIS FC 27</desc></programme>
+<programme start="20261214070000 +0000" stop="20261218235959 +0000" channel="B1GUFC00.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213190000 +0000" channel="B1GLiveDarts02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213190000 +0000" stop="20261213233000 +0000" channel="B1GLiveDarts02.uk"><title lang="en">PDC Event 02 : 2026/2</title><desc lang="en">PDC Event 02 : 2026/27 World Championships | Day 3 - Evening Session Watch live the 2026/27 Paddy Power World Darts Championship – the biggest event in the PDC calendar, as 128 of the world’s best players descend on Alexandra Palace in London from 11 December to 3 January. Spanning the festive period, the tournament sees the world’s elite battle it out in a thrilling set-play format, with the action culminating in the final as one player is crowned World Champion and claims the prestigious Sid Waddell Trophy, alongside a record-equalling £1 million winner’s prize.</desc></programme>
+<programme start="20261213233000 +0000" stop="20261218235959 +0000" channel="B1GLiveDarts02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261213210500 +0000" channel="B1GNFL11.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213210500 +0000" stop="20261214010500 +0000" channel="B1GNFL11.uk"><title lang="en">NFL  | 11 - 4:05pm Ch</title><desc lang="en">NFL  | 11 - 4:05pm Chargers at Raiders</desc></programme>
 <programme start="20261214010500 +0000" stop="20261218235959 +0000" channel="B1GNFL11.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
@@ -1192,35 +1198,36 @@
 <programme start="20261213000000 +0000" stop="20261214012000 +0000" channel="B1GNFL14.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261214012000 +0000" stop="20261214052000 +0000" channel="B1GNFL14.uk"><title lang="en">NFL  | 14 - SNF 8:20p</title><desc lang="en">NFL  | 14 - SNF 8:20pm Bills at Packers</desc></programme>
 <programme start="20261214052000 +0000" stop="20261218235959 +0000" channel="B1GNFL14.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213000000 +0000" channel="B1GNBA02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213033000 +0000" channel="B1GNBA02.uk"><title lang="en">NBA  02: Washington W</title><desc lang="en">NBA  02: Washington Wizards vs Charlotte Hornets @ Dec 12 7:00 PM</desc></programme>
-<programme start="20261213033000 +0000" stop="20261218235959 +0000" channel="B1GNBA02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213003000 +0000" channel="B1GNBA03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213003000 +0000" stop="20261213040000 +0000" channel="B1GNBA03.uk"><title lang="en">NBA  03: Philadelphia</title><desc lang="en">NBA  03: Philadelphia 76ers vs Orlando Magic @ Dec 12 7:30 PM</desc></programme>
-<programme start="20261213040000 +0000" stop="20261218235959 +0000" channel="B1GNBA03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213010000 +0000" channel="B1GNBA04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213010000 +0000" stop="20261213043000 +0000" channel="B1GNBA04.uk"><title lang="en">NBA  04: Cleveland Ca</title><desc lang="en">NBA  04: Cleveland Cavaliers vs Golden State Warriors @ Dec 12 8:00 PM</desc></programme>
-<programme start="20261213043000 +0000" stop="20261218235959 +0000" channel="B1GNBA04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213013000 +0000" channel="B1GNBA05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213013000 +0000" stop="20261213050000 +0000" channel="B1GNBA05.uk"><title lang="en">NBA  05: Miami Heat v</title><desc lang="en">NBA  05: Miami Heat vs New York Knicks @ Dec 12 8:30 PM</desc></programme>
-<programme start="20261213050000 +0000" stop="20261218235959 +0000" channel="B1GNBA05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="B1GNBA06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213020000 +0000" stop="20261213053000 +0000" channel="B1GNBA06.uk"><title lang="en">NBA  06: Phoenix Suns</title><desc lang="en">NBA  06: Phoenix Suns vs Minnesota Timberwolves @ Dec 12 9:00 PM</desc></programme>
-<programme start="20261213053000 +0000" stop="20261218235959 +0000" channel="B1GNBA06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213023000 +0000" channel="B1GNBA07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213023000 +0000" stop="20261213060000 +0000" channel="B1GNBA07.uk"><title lang="en">NBA  07: Utah Jazz vs</title><desc lang="en">NBA  07: Utah Jazz vs Denver Nuggets @ Dec 12 9:30 PM</desc></programme>
-<programme start="20261213060000 +0000" stop="20261218235959 +0000" channel="B1GNBA07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261213010000 +0000" channel="B1GDirtVision01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213010000 +0000" stop="20261213050000 +0000" channel="B1GDirtVision01.uk"><title lang="en">DIRTVISION 01 : iRaci</title><desc lang="en">DIRTVISION 01 : iRacing 8:00 pm</desc></programme>
-<programme start="20261213050000 +0000" stop="20261218235959 +0000" channel="B1GDirtVision01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213200000 +0000" channel="B1GNBA01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213200000 +0000" stop="20261213233000 +0000" channel="B1GNBA01.uk"><title lang="en">NBA  01: Brooklyn Net</title><desc lang="en">NBA  01: Brooklyn Nets vs Boston Celtics @ Dec 13 3:00 PM</desc></programme>
+<programme start="20261213233000 +0000" stop="20261218235959 +0000" channel="B1GNBA01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213203000 +0000" channel="B1GNBA02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213203000 +0000" stop="20261214000000 +0000" channel="B1GNBA02.uk"><title lang="en">NBA  02: Oklahoma Cit</title><desc lang="en">NBA  02: Oklahoma City Thunder vs Toronto Raptors @ Dec 13 3:30 PM</desc></programme>
+<programme start="20261214000000 +0000" stop="20261218235959 +0000" channel="B1GNBA02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213220000 +0000" channel="B1GNBA03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213220000 +0000" stop="20261214013000 +0000" channel="B1GNBA03.uk"><title lang="en">NBA  03: Indiana Pace</title><desc lang="en">NBA  03: Indiana Pacers vs Detroit Pistons @ Dec 13 5:00 PM</desc></programme>
+<programme start="20261214013000 +0000" stop="20261218235959 +0000" channel="B1GNBA03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261213230000 +0000" channel="B1GNBA04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213230000 +0000" stop="20261214023000 +0000" channel="B1GNBA04.uk"><title lang="en">NBA  04: Chicago Bull</title><desc lang="en">NBA  04: Chicago Bulls vs Houston Rockets @ Dec 13 6:00 PM</desc></programme>
+<programme start="20261214023000 +0000" stop="20261218235959 +0000" channel="B1GNBA04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261214000000 +0000" channel="B1GNBA05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261214000000 +0000" stop="20261214033000 +0000" channel="B1GNBA05.uk"><title lang="en">NBA  05: San Antonio </title><desc lang="en">NBA  05: San Antonio Spurs vs LA Clippers @ Dec 13 7:00 PM</desc></programme>
+<programme start="20261214033000 +0000" stop="20261218235959 +0000" channel="B1GNBA05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261214020000 +0000" channel="B1GNBA06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261214020000 +0000" stop="20261214053000 +0000" channel="B1GNBA06.uk"><title lang="en">NBA  06: Sacramento K</title><desc lang="en">NBA  06: Sacramento Kings vs New Orleans Pelicans @ Dec 13 9:00 PM</desc></programme>
+<programme start="20261214053000 +0000" stop="20261218235959 +0000" channel="B1GNBA06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261214010000 +0000" channel="B1GDirtVision01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261214010000 +0000" stop="20261214050000 +0000" channel="B1GDirtVision01.uk"><title lang="en">DIRTVISION 01 : iRaci</title><desc lang="en">DIRTVISION 01 : iRacing 8:00 pm</desc></programme>
+<programme start="20261214050000 +0000" stop="20261218235959 +0000" channel="B1GDirtVision01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLivePPV01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLivePPV02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLivePPV03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLivePPV04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveBoxing01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveBoxing02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveBoxing03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveBoxing04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveBoxing05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUFC00.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUFC01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUFC02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUFC03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
@@ -1233,12 +1240,15 @@
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUFC10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1G DAZNPPVFHD.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1G DAZNPPVHD.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents11.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents12.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveEvents13.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
@@ -1278,19 +1288,6 @@
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GFiteTV10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GFiteTV11.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GFiteTV12.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports11.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports12.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports13.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports14.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports15.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveSports16.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
@@ -1331,29 +1328,29 @@
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent16.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent17.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent18.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent19.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent20.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent21.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent22.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent23.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent24.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent25.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent26.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent27.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent28.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent29.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GEPLEvent30.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball11.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball12.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball13.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball14.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball15.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball16.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball17.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball18.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball19.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball20.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball21.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball22.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball23.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball24.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball25.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveFootball26.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
@@ -1493,15 +1490,23 @@
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GMonoMax02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GMonoMax03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GMonoMax04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GMonoMax05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GMonoMax06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GMonoMax07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLigue01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLigue02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLigue03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLigue04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLigue05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLigue06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLigue07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GWSL01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GWSL02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GWSL03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GWSL04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GWSL05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GWSL06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GWSL07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GAFL01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GAFL02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GAFL03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
@@ -1523,8 +1528,6 @@
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveRugby02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveRugby03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveRugby04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveRugby05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveRugby06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveRugby07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveRugby08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveRugby09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
@@ -1554,7 +1557,6 @@
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GFloRugby07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GFloRugby08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveDarts01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveDarts02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveDarts03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveDarts04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GLiveDarts05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
@@ -1599,7 +1601,7 @@
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GMLB15.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GMLB16.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GMLB17.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNBA01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNBA07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNBA08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNBA09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNBA10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
@@ -1651,10 +1653,15 @@
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNFL10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNFL15.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNFL16.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL10.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL11.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL12.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
+<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL13.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL14.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL15.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GNHL16.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
@@ -1870,9 +1877,6 @@
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUSTennis01.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUSTennis02.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUSTennis03.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUSTennis04.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUSTennis05.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
-<programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUSTennis06.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUSTennis07.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUSTennis08.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
 <programme start="20261213000000 +0000" stop="20261218235959 +0000" channel="B1GUSTennis09.uk"><title lang="en">Program Coming Soon..</title><desc lang="en">Program Coming Soon..</desc></programme>
